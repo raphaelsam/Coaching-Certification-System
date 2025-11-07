@@ -1,0 +1,11 @@
+[project]
+name = "certification"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.coaching]
+path = "contracts/coaching.clar"
+depends_on = []
